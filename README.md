@@ -56,6 +56,13 @@ Hello👋! I'm a **Computer Science major** at the **University of San Francisco
   <img src="https://img.shields.io/badge/RAG-6E56CF?style=for-the-badge&logoColor=white" height="40"/>
 </p>
 
+#### **UX/UI & Design**
+<p align="left">
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" height="40"/>
+  <img src="https://img.shields.io/badge/Adobe%20Photoshop-001E36?style=for-the-badge&logo=adobephotoshop&logoColor=31A8FF" height="40"/>
+  <img src="https://img.shields.io/badge/Adobe%20Illustrator-330000?style=for-the-badge&logo=adobeillustrator&logoColor=FF9A00" height="40"/>
+</p>
+
 #### 📫 Connect with Me
 <p align="left">
   <a href="https://www.linkedin.com/in/leisha-figuerres-862096347/">
